@@ -73,7 +73,7 @@ export default function Hero() {
               color: "#F5F0E8",
               textShadow:
                 "0 0 60px rgba(199,150,62,0.3), 0 0 120px rgba(179,58,43,0.12)",
-              letterSpacing: "0.12em",
+              letterSpacing: "0.15em",
             }}
           >
             永楽食堂

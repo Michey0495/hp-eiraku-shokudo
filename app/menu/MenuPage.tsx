@@ -142,7 +142,7 @@ export default function MenuPage() {
                 letterSpacing: "0.15em",
               }}
             >
-              品書
+              お品書き
             </h1>
             <div className="amber-divider" />
           </div>
